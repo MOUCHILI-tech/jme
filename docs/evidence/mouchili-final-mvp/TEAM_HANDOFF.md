@@ -17,7 +17,9 @@
 Offline demo launch:
 
 ```bash
-cd JME_Final_MVP_Evidence/offline/dist
+cd JME_Final_MVP_Evidence
+python restore_offline.py
+cd offline/dist
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
