@@ -1,0 +1,126 @@
+{
+  "all_zero_reward": false,
+  "cases": 72,
+  "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+  "contract_version": "0.1.0",
+  "data": "Public synthetic replay; no physical sensor evidence or secret holdout",
+  "full_rows": "offline/dist/results.json",
+  "local_bs": 0.17846065194444444,
+  "reference": "basic_fusion",
+  "results": [
+    {
+      "brier": 0.17846065194444444,
+      "cases": 72,
+      "domains": {
+        "tunnel_robot": {
+          "audio_match": 0.7916666666666666,
+          "brier": 0.14284605,
+          "cases": 24
+        },
+        "uav": {
+          "audio_match": 0.7083333333333334,
+          "brier": 0.19940523583333333,
+          "cases": 24
+        },
+        "vehicle": {
+          "audio_match": 0.7916666666666666,
+          "brier": 0.19313067000000003,
+          "cases": 24
+        }
+      },
+      "eligible": true,
+      "errors": [],
+      "mean_wire_bytes": 0.0,
+      "metrics": {
+        "A": 0.7638888888888888,
+        "E": 1.0,
+        "F": 0,
+        "P": 0.8215393480555555
+      },
+      "name": "local_only",
+      "normalized_weight": 0.0,
+      "p95_ms": 0.09704,
+      "peak_traced_bytes": 1344,
+      "raw_reward": 0,
+      "row_count": 72,
+      "score": 0.631393517
+    },
+    {
+      "brier": 0.12154100104991511,
+      "cases": 72,
+      "domains": {
+        "tunnel_robot": {
+          "audio_match": 0.9583333333333334,
+          "brier": 0.114865085206375,
+          "cases": 24
+        },
+        "uav": {
+          "audio_match": 0.9166666666666666,
+          "brier": 0.1314987561933148,
+          "cases": 24
+        },
+        "vehicle": {
+          "audio_match": 0.9166666666666666,
+          "brier": 0.11825916175005556,
+          "cases": 24
+        }
+      },
+      "eligible": true,
+      "errors": [],
+      "mean_wire_bytes": 818.4861111111111,
+      "metrics": {
+        "A": 0.9305555555555556,
+        "E": 1.0,
+        "F": 0.2870809082525241,
+        "P": 0.8784589989500848
+      },
+      "name": "basic_fusion",
+      "normalized_weight": 0.0,
+      "p95_ms": 0.603441,
+      "peak_traced_bytes": 4844,
+      "raw_reward": 0,
+      "row_count": 72,
+      "score": 0.7592649377542761
+    },
+    {
+      "brier": 0.08317781609842109,
+      "cases": 72,
+      "domains": {
+        "tunnel_robot": {
+          "audio_match": 0.9583333333333334,
+          "brier": 0.07047532794549008,
+          "cases": 24
+        },
+        "uav": {
+          "audio_match": 0.875,
+          "brier": 0.09159627992679831,
+          "cases": 24
+        },
+        "vehicle": {
+          "audio_match": 0.9166666666666666,
+          "brier": 0.08746184042297489,
+          "cases": 24
+        }
+      },
+      "eligible": true,
+      "errors": [],
+      "mean_wire_bytes": 818.4861111111111,
+      "metrics": {
+        "A": 0.9166666666666666,
+        "E": 1.0,
+        "F": 0.4805701128813772,
+        "P": 0.9168221839015789
+      },
+      "name": "uncertainty_fusion",
+      "normalized_weight": 1.0,
+      "p95_ms": 0.608621,
+      "peak_traced_bytes": 4844,
+      "raw_reward": 0.06093979736003308,
+      "row_count": 72,
+      "score": 0.8202047351143091
+    }
+  ],
+  "runtime_note": "Latency and traced memory are host-specific, not physical edge measurements.",
+  "seed": 42,
+  "suite": "v0.2-public"
+}

@@ -1,0 +1,113 @@
+{
+  "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+  "incentive": {
+    "candidate_names": [
+      "uncertainty_fusion"
+    ],
+    "chain_admission": "BLOCKED",
+    "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+    "contract_version": "0.1.0",
+    "fixture_uid_map": {
+      "basic_fusion": 102,
+      "local_only": 101,
+      "uncertainty_fusion": 103
+    },
+    "mode": "OFFLINE_FIXTURE_ONLY",
+    "netuid": null,
+    "network": null,
+    "raw_rewards": {
+      "basic_fusion": 0.0,
+      "local_only": 0.0,
+      "uncertainty_fusion": 0.060939797360032966
+    },
+    "reason": "No live metagraph, approved Testnet identity, private holdout or external miner sandbox.",
+    "reference": "basic_fusion",
+    "report_sha256": "511116baeaa2f91af49fbe8ec161f82aed349f2c3e91b21c13d4aa43d4351644",
+    "schema": "jme-weight-intent-0.1",
+    "status": "DRY_RUN_POSITIVE",
+    "submit": false,
+    "uids": [
+      103
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "incentive_evidence_type": "OFFLINE_FIXTURE_ONLY_NOT_CHAIN_EMISSIONS",
+  "invalid_observation_rejection": {
+    "actual_accepted_observations": 1,
+    "actual_ingress_reasons": {
+      "candidate": 1,
+      "freshness": 1
+    },
+    "effect": "The expired observation is rejected; the normalized request remains valid with the other eligible peer. This is observation-level rejection, not whole-evaluation disqualification.",
+    "expected_accepted_observations": 1,
+    "fixture": "swarmbench.swarm_bench.fixture('vehicle', 'expired')",
+    "invalid_observation": {
+      "event_id": "obs-0",
+      "event_type": "region_obstruction",
+      "frame_id": "tunnel_robot-peer-local",
+      "observed_at_ms": 4900,
+      "p_blocked": 0.92,
+      "position_m": [
+        0.0,
+        -6.0,
+        0.0
+      ],
+      "position_sigma_m": 0.3,
+      "region_id": "ahead",
+      "source_id": "tunnel_robot-peer",
+      "valid_until_ms": 5000
+    },
+    "normalized_request": {
+      "agent_id": "vehicle-ego",
+      "agent_type": "vehicle",
+      "frame_id": "ego-local",
+      "local_p_blocked": 0.5,
+      "local_visible": false,
+      "native_safety_alert": false,
+      "peer_link_available": true,
+      "peer_observations": [
+        {
+          "event_id": "obs-1",
+          "event_type": "region_obstruction",
+          "frame_id": "ego-local",
+          "observed_at_ms": 4900,
+          "p_blocked": 0.88,
+          "position_m": [
+            8.0,
+            5.551115123125783e-16,
+            0.0
+          ],
+          "position_sigma_m": 0.3717526059088221,
+          "region_id": "ahead",
+          "source_id": "uav-peer",
+          "valid_until_ms": 6000
+        }
+      ],
+      "pose_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pose_sigma_m": 0.2,
+      "scenario_id": "host-vehicle-expired",
+      "schema_version": "0.1.0",
+      "target_region": "ahead",
+      "timestamp_ms": 5000
+    },
+    "rejected_event_absent_from_normalized_request": true,
+    "scenario_id": "host-vehicle-expired",
+    "transport_evidence": {
+      "accepted_observations": 1,
+      "budget_failed": false,
+      "host_round_ms": 124.75,
+      "received_bytes": 979,
+      "received_datagrams": 2,
+      "sender_processes": 2,
+      "sent_datagrams": 2,
+      "transport_missing": 0
+    },
+    "violated_rule": "freshness: valid_until_ms equals scenario timestamp_ms and is therefore not fresh"
+  }
+}

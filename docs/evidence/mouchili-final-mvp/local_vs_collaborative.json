@@ -1,0 +1,87 @@
+{
+  "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+  "comparison_note": "Same underlying public case for every policy. The isolated baseline receives no peer observations, matching the official Validator; fusion policies receive the same eligible peers. Improvement on this case is not a claim of universal superiority.",
+  "input": "fixed_public_scenario.json",
+  "official_validator_rows": {
+    "basic_fusion": {
+      "audio": "DUCK",
+      "audio_match": 1,
+      "brier": 0.05893970062499998,
+      "domain": "vehicle",
+      "expected_audio": "DUCK",
+      "predicted": 0.757225,
+      "scenario_id": "s-ae8492171d53434bb88139b9",
+      "truth": 1,
+      "wire_bytes": 790
+    },
+    "local_only": {
+      "audio": "DUCK",
+      "audio_match": 1,
+      "brier": 0.29680703999999997,
+      "domain": "vehicle",
+      "expected_audio": "DUCK",
+      "predicted": 0.4552,
+      "scenario_id": "s-ae8492171d53434bb88139b9",
+      "truth": 1,
+      "wire_bytes": 0
+    },
+    "uncertainty_fusion": {
+      "audio": "DUCK",
+      "audio_match": 1,
+      "brier": 0.0008080425926880977,
+      "domain": "vehicle",
+      "expected_audio": "DUCK",
+      "predicted": 0.97157391,
+      "scenario_id": "s-ae8492171d53434bb88139b9",
+      "truth": 1,
+      "wire_bytes": 790
+    }
+  },
+  "policy_outputs": {
+    "basic_fusion": {
+      "accepted_peers": 3,
+      "decision": {
+        "audio_policy": "DUCK",
+        "outgoing_messages": [],
+        "p_blocked": 0.757225,
+        "scenario_id": "s-ae8492171d53434bb88139b9",
+        "uncertainty": 0.48555
+      },
+      "mode": "MOCK_REPLAY",
+      "simulated_gain": 0.012,
+      "status": "OK"
+    },
+    "local_only": {
+      "accepted_peers": 0,
+      "decision": {
+        "audio_policy": "DUCK",
+        "outgoing_messages": [],
+        "p_blocked": 0.4552,
+        "scenario_id": "s-ae8492171d53434bb88139b9",
+        "uncertainty": 0.9104
+      },
+      "mode": "MOCK_REPLAY",
+      "simulated_gain": 0.012,
+      "status": "OK"
+    },
+    "uncertainty_fusion": {
+      "accepted_peers": 3,
+      "decision": {
+        "audio_policy": "DUCK",
+        "outgoing_messages": [],
+        "p_blocked": 0.97157391,
+        "scenario_id": "s-ae8492171d53434bb88139b9",
+        "uncertainty": 0.05685218
+      },
+      "mode": "MOCK_REPLAY",
+      "simulated_gain": 0.012,
+      "status": "OK"
+    }
+  },
+  "public_seed": 42,
+  "public_synthetic_truth": {
+    "audio_policy": "DUCK",
+    "blocked": 1
+  },
+  "scenario_id": "s-ae8492171d53434bb88139b9"
+}
