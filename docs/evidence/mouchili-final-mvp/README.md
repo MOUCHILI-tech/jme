@@ -34,6 +34,7 @@ From the extracted evidence directory:
 
 ```bash
 cd JME_Final_MVP_Evidence
+python restore_offline.py
 sha256sum -c SHA256SUMS
 
 cd offline/dist
@@ -51,7 +52,7 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8765/index.html`. Stop the server with Ctrl+C. The page and its JSON inputs are contained in `offline/dist/`; no internet service is needed.
 
-Two reference screenshots of the verified offline replay are distributed with Mouchili's final submission ZIP. They are omitted from this GitHub text-only evidence mirror to avoid binary-transfer corruption. All executable offline assets, generated JSON, logs, and textual evidence are included here. The root `SHA256SUMS` was regenerated specifically for this mirror.
+Two reference screenshots of the verified offline replay are distributed with Mouchili's final submission ZIP. They are omitted from this GitHub text-only evidence mirror to avoid binary-transfer corruption. All executable offline assets are preserved in `offline_assets.tar.gz.base64` and restored by `restore_offline.py`, which verifies the archive and both nested checksum manifests. Generated JSON, logs, and textual evidence are included directly. The root `SHA256SUMS` was regenerated specifically for this mirror.
 
 Browser verification covered the generated scenario/policy controls, all 72 public scenarios, the three policies, and recorded zero console errors. External requests were blocked during the check.
 
@@ -136,7 +137,7 @@ Additional handoff and audit documents:
 The selected vehicle case has `local_visible=false`, an available peer link, three synthetic peer observations, target region `ahead`, and timestamp `5000` ms. Public synthetic truth is `blocked=1`, `audio_policy=DUCK`.
 
 | Policy | p_blocked | Uncertainty | Audio | Accepted peers | Brier |
-|---|---:|---:|---|---:|---:|
+|---|---:|---:|---:|---:|---:|
 | `local_only` | 0.4552 | 0.9104 | DUCK | 0 | 0.29680703999999997 |
 | `basic_fusion` | 0.757225 | 0.48555 | DUCK | 3 | 0.05893970062499998 |
 | `uncertainty_fusion` | 0.97157391 | 0.05685218 | DUCK | 3 | 0.0008080425926880977 |
