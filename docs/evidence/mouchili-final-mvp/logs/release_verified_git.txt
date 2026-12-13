@@ -1,0 +1,24 @@
+{
+  "release": "0.2-candidate",
+  "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+  "python": "3.12.12",
+  "public_cases": 144,
+  "policy_evaluations": 432,
+  "reproducible_P_F_A_and_rows": true,
+  "admission": {
+    "simulation": "PASS",
+    "hardware": "BLOCKED",
+    "open_miners": "BLOCKED",
+    "chain": "BLOCKED",
+    "physical_operation": "NOT_ADMITTED"
+  },
+  "files": {
+    "tests.txt": "6267b2ceb076e76e8ee75789928de6b276e124e0f3fc9453bbea1e8aec85d3e5",
+    "results.json": "73efc122d5f091d59792cc14887f5cdc83eda77041897e91ebb715c127ad5359",
+    "second_public_seed.json": "ce94747d653d99fd3e34eb2957806ce3c06f1f83a117b235853a7f8e4afbea22",
+    "example_request.json": "1b1e7e5b8b41d8bee4404d944028217c0be4cd46f5e43b9f2cffa6801c7bb4eb",
+    "example_edge_response.json": "a86f1deabfee4d87f17ccbc3981d761351ec0a62450ca17c518f0d1c98b23a81",
+    "index.html": "80df0c74f548edf982ac2b4fd0a6311186dfc8d864cd8f31762952b457884f86",
+    "manifest.json": "1e23e6a1945ca10d887fce9f0500e4aefa95803ed980b4cd5a423a1739726fc5"
+  }
+}

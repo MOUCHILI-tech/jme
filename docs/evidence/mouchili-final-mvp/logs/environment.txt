@@ -1,0 +1,9 @@
+repository=https://github.com/Dropineth/jme
+requested_branch=main
+authoritative_commit=1215c44b5ea8dec04b68338c6370d2729e4fc65f
+source_transport=https://codeload.github.com/Dropineth/jme/tar.gz/1215c44b5ea8dec04b68338c6370d2729e4fc65f
+source_archive_sha256=b539125aa30fc77bd300983f6ebe9796e2026e68fb55a7f41ed6945cc9c341a9
+note=git clone failed twice with GnuTLS handshake errors; exact commit archive used instead
+working_directory=/mnt/agents/work/jme-final-archive/jme-1215c44b5ea8dec04b68338c6370d2729e4fc65f
+python=Python 3.12.12
+platform=Linux-6.18.62-x86_64-with-glibc2.36

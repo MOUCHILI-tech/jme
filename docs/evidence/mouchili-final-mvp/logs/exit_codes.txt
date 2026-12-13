@@ -1,0 +1,4 @@
+tests_exit=0
+team_smoke_exit=1
+release_exit=0
+team_checksums_exit=99

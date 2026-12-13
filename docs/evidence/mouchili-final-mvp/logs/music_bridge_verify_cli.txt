@@ -1,0 +1,8 @@
+{
+  "status": "INTERFACE_PASS",
+  "command_id": "ff0281dcc38c1303a2e4ea4f6bd839c66a42ec385f6c8ac9bf42cdad72348865",
+  "engine_evidence": "MOCK_ONLY",
+  "applied_policy": "DUCK",
+  "hardware_admission": "BLOCKED",
+  "production_admission": "BLOCKED"
+}

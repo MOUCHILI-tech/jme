@@ -1,0 +1,37 @@
+{
+  "schema": "jme-music-command-0.1",
+  "scenario_id": "s-ae8492171d53434bb88139b9",
+  "issued_at_ms": 5000,
+  "expires_at_ms": 5900,
+  "cues": {
+    "driver_load": {
+      "basis": "UNKNOWN",
+      "value": "unknown"
+    },
+    "mode": "SYNTHETIC_REPLAY",
+    "motion": {
+      "basis": "SIMULATED",
+      "value": "still"
+    },
+    "observed_at_ms": 5000,
+    "speed_mps": {
+      "basis": "UNKNOWN",
+      "value": null
+    },
+    "valid_until_ms": 5900,
+    "weather": {
+      "basis": "SIMULATED",
+      "value": "clear"
+    }
+  },
+  "fusion": {
+    "p_blocked": 0.97157391,
+    "uncertainty": 0.05685218,
+    "accepted_peers": 3,
+    "native_safety_alert": false,
+    "validator_audio_policy": "DUCK"
+  },
+  "audio_policy": "DUCK",
+  "generate": true,
+  "command_id": "ff0281dcc38c1303a2e4ea4f6bd839c66a42ec385f6c8ac9bf42cdad72348865"
+}

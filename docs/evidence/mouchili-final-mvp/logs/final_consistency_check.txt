@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "deterministic_artifacts_compared": 10,
+  "ignored_fields": [
+    "invalid_observation_rejection.transport_evidence.host_round_ms"
+  ],
+  "music_cli_command_match": true,
+  "music_cli_verification": "INTERFACE_PASS",
+  "engine_evidence": "MOCK_ONLY"
+}
