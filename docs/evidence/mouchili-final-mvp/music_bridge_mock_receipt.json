@@ -1,0 +1,12 @@
+{
+  "acknowledged_at_ms": 5000,
+  "applied_policy": "DUCK",
+  "command_id": "ff0281dcc38c1303a2e4ea4f6bd839c66a42ec385f6c8ac9bf42cdad72348865",
+  "engine_mode": "MOCK_RECEIPT",
+  "model_id": "interface-test-double",
+  "model_sha256": null,
+  "pcm_sha256": null,
+  "rendered_pcm_frames": 0,
+  "schema": "jme-music-receipt-0.1",
+  "status": "APPLIED"
+}

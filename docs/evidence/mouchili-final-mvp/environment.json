@@ -1,0 +1,18 @@
+{
+  "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+  "evidence_classification": {
+    "chain": "Not connected",
+    "hardware": "None",
+    "inputs": "Public synthetic replay and synthetic host fixture",
+    "real_music_model": "Not executed",
+    "software": "Executed official code and generated artifacts"
+  },
+  "official_contract_version": "0.1.0",
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "public_seed": 42,
+  "python": "3.12.12",
+  "repository": "https://github.com/Dropineth/jme",
+  "requested_branch": "main",
+  "scenario_id": "s-ae8492171d53434bb88139b9",
+  "tree": "1399a2bd6f917426a829abf4c2049288425d9690"
+}

@@ -1,0 +1,21 @@
+{
+  "driver_load": {
+    "basis": "UNKNOWN",
+    "value": "unknown"
+  },
+  "mode": "SYNTHETIC_REPLAY",
+  "motion": {
+    "basis": "SIMULATED",
+    "value": "still"
+  },
+  "observed_at_ms": 5000,
+  "speed_mps": {
+    "basis": "UNKNOWN",
+    "value": null
+  },
+  "valid_until_ms": 5900,
+  "weather": {
+    "basis": "SIMULATED",
+    "value": "clear"
+  }
+}

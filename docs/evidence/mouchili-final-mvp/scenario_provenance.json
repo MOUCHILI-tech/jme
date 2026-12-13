@@ -1,0 +1,23 @@
+{
+  "agent_id": "vehicle-ego",
+  "checkout_state": "DETACHED_HEAD",
+  "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+  "domain": "vehicle",
+  "evidence_type": "PUBLIC_SYNTHETIC_SOFTWARE_REPLAY",
+  "generation_command": "python reproduce.py --repo <frozen-jme-checkout> --out <evidence-directory>",
+  "local_visible": false,
+  "peer_link_available": true,
+  "public_seed": 42,
+  "public_synthetic_truth": {
+    "audio_policy": "DUCK",
+    "blocked": 1
+  },
+  "received_peer_observations": 3,
+  "repository": "https://github.com/Dropineth/jme",
+  "requested_branch": "main",
+  "scenario_id": "s-ae8492171d53434bb88139b9",
+  "selection": "First shuffled public case returned by swarmbench.v2.build(42), not selected by score",
+  "target_region": "ahead",
+  "timestamp_ms": 5000,
+  "tree": "1399a2bd6f917426a829abf4c2049288425d9690"
+}

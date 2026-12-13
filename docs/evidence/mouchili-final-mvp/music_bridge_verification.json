@@ -1,0 +1,18 @@
+{
+  "actual_music_model_executed": false,
+  "command_schema_validated": true,
+  "commit": "1215c44b5ea8dec04b68338c6370d2729e4fc65f",
+  "deterministic_regeneration": true,
+  "pcm_generated": false,
+  "physical_board_and_audio": "BLOCKED",
+  "real_music_model_adapter": "BLOCKED",
+  "scenario_id": "s-ae8492171d53434bb88139b9",
+  "verification": {
+    "applied_policy": "DUCK",
+    "command_id": "ff0281dcc38c1303a2e4ea4f6bd839c66a42ec385f6c8ac9bf42cdad72348865",
+    "engine_evidence": "MOCK_ONLY",
+    "hardware_admission": "BLOCKED",
+    "production_admission": "BLOCKED",
+    "status": "INTERFACE_PASS"
+  }
+}
